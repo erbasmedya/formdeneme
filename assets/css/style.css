@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+body { font-family: 'Lato', sans-serif; color: #333; line-height: 1.6; }
+
+/* Header Styling */
+.top-bar { font-size: 12px; letter-spacing: 0.5px; }
+.navbar-brand img { transition: opacity 0.3s; }
+.navbar-nav .nav-link {
+    font-weight: 700;
+    color: #222 !important;
+    font-size: 13px;
+    text-transform: uppercase;
+    padding: 15px 12px !important;
+    letter-spacing: 0.5px;
+}
+.navbar-nav .nav-link:hover { color: #83b735 !important; }
+.main-header { box-shadow: 0 2px 20px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 1000; }
+
+/* Buttons */
+.btn-primary { background-color: #83b735; border-color: #83b735; font-weight: 700; text-transform: uppercase; font-size: 14px; padding: 12px 25px; border-radius: 3px; }
+.btn-primary:hover { background-color: #74a32f; border-color: #74a32f; }
+
+/* Product/Category Cards */
+.category-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+    background: #fff;
+}
+.category-card:hover { box-shadow: 0 14px 28px rgba(0,0,0,0.1), 0 10px 10px rgba(0,0,0,0.05); border-color: transparent; }
+.category-card img { max-width: 60px; height: auto; }
+
+.product-card { border: 1px solid #f0f0f0; border-radius: 0; overflow: hidden; }
+.product-card .card-body { padding: 20px; }
+.product-card .card-title { font-size: 15px; font-weight: 700; min-height: 40px; }
+.product-card .price { color: #83b735; font-weight: 900; font-size: 20px; }
+
+/* Form Elements */
+.option-input { border-radius: 4px; border: 1px solid #ddd; }
+.form-weight-bold { color: #555; }
+
+/* Footer */
+footer h6 { font-weight: 700; text-transform: uppercase; margin-bottom: 20px; font-size: 14px; }
+footer .filter-white { filter: brightness(0) invert(1); }
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar-nav .nav-link { padding: 10px 0 !important; }
+    .top-bar { display: none; }
+}
